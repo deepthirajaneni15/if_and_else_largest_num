@@ -6,5 +6,6 @@ int main(){
     primtf("enter two numbers:\n");
     scanf("%d %d", &num1, &num2);
      
-
+    if (num1>num2)
+	    
 
