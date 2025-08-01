@@ -2,4 +2,9 @@
 
 int main(){
     int num1,num2,largest;
+      
+    primtf("enter two numbers:\n");
+    scanf("%d %d", &num1, &num2);
+     
+
 
