@@ -12,3 +12,5 @@ int main(){
     else
       printf("the largest number is : %d",num2);
 
+    return 0;
+}
