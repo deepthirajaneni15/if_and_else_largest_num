@@ -10,4 +10,5 @@ int main(){
      printf("the largest number is : %d",num1);
 
     else
+      printf("the largest number is : %d",num2);
 
